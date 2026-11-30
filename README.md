@@ -19,3 +19,8 @@ Curated cybersecurity research summaries by topic. Reconstructed from historical
 - [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) — Application security playbooks
 
 See each repository for evidence limitations and defensive research notes.
+
+## Research progress and website
+
+- [Publication and reproducibility progress](docs/PROGRESS.md)
+- [Static portfolio website source](docs/index.html) (GitHub Pages deployment is not verified.)

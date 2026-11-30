@@ -1,0 +1,21 @@
+# SHADEX Research Portfolio
+
+Curated cybersecurity research summaries by topic. Reconstructed from historical project handover records with AI assistance; not an archive of original source code or a claim of independently verified findings.
+
+## Research index
+- [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) — API authorization
+- [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) — Web application security
+- [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) — Business logic security
+- [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) — OAuth and OIDC security
+- [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) — OWASP security labs
+- [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) — DevSecOps and secure CI/CD
+- [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) — Threat modeling
+- [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) — Digital forensics and incident response
+- [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) — Linux security
+- [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) — Secure coding
+- [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) — Python security utilities
+- [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) — Defensive service configuration review
+- [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) — Responsible vulnerability research
+- [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) — Application security playbooks
+
+See each repository for evidence limitations and defensive research notes.

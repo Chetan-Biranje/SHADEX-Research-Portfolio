@@ -48,3 +48,6 @@ All 14 GitHub lab blobs matched locally executed copies; 41/41 test methods pass
 
 ## n8n integration status
 The existing Personal OS draft was updated to monitor the 14 research subject repositories via public GitHub Actions metadata, retaining the general repository sample. Existing credentials, delivery recipients and gates were not changed. The draft was saved without new validation warnings; live execution and production publication of the changes have not been verified. No automatic disclosure or external research testing is configured.
+
+## Integration activation update
+The read-only research CI monitoring change was published in the existing Personal OS workflow. A later active-version check confirmed research coverage remains present. Actual scheduled execution is not yet verified. GitHub Pages, full history secret scanning and reviewed releases still require repository administration access. Historical repository lookups did not recover original source; unavailable URLs do not establish deletion.

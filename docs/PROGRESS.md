@@ -51,3 +51,6 @@ The existing Personal OS draft was updated to monitor the 14 research subject re
 
 ## Integration activation update
 The read-only research CI monitoring change was published in the existing Personal OS workflow. A later active-version check confirmed research coverage remains present. Actual scheduled execution is not yet verified. GitHub Pages, full history secret scanning and reviewed releases still require repository administration access. Historical repository lookups did not recover original source; unavailable URLs do not establish deletion.
+
+## Hosted CI verification update
+All 28 returned lab regression CI runs across 14 subject repositories succeeded. A preliminary credential-pattern screen of 14 technical research documents returned no matches; all 15 default branch file trees were inventoried. See [the CI links and review scope](CI-SECURITY-REVIEW.md). This supersedes previous hosted CI pending status. Comprehensive history secret scanning, Pages activation, release review, and original artifact recovery remain pending. The central health workflow has no observed runs yet.

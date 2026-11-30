@@ -24,3 +24,10 @@ See each repository for evidence limitations and defensive research notes.
 
 - [Publication and reproducibility progress](docs/PROGRESS.md)
 - [Static portfolio website source](docs/index.html) (GitHub Pages deployment is not verified.)
+
+## Governance and availability monitoring
+
+- [Original research recovery inventory](docs/RECOVERY-INVENTORY.md)
+- [Publication and audit gate](docs/PUBLICATION-GATE.md)
+- [Citation metadata](CITATION.cff)
+- [Read-only publication health workflow](.github/workflows/publication-health.yml): manual or weekly (Monday 09:00 IST nominal schedule). Execution not verified. No automatic publication or modification of vulnerability evidence.

@@ -36,3 +36,13 @@ See each repository for evidence limitations and defensive research notes.
 
 - [Local test report: 41/41 passed, 14/14 SHA-matched files](docs/LOCAL-TEST-RESULTS.md)
 - GitHub-hosted CI: 28/28 observed runs successful across 14 subject repositories. See [hosted CI and preliminary security review](docs/CI-SECURITY-REVIEW.md).
+
+
+## Research ecosystem resources
+- [Master roadmap](docs/MASTER-ROADMAP.md)
+- [Five advanced labs and hosted CI results](docs/ADVANCED-LABS.md)
+- [Research paper template](docs/RESEARCH-PAPER-TEMPLATE.md)
+- [Reviewed content draft template](docs/CONTENT-DRAFT-TEMPLATE.md)
+- [v0.1.0 prerelease draft](docs/RELEASE-0.1.0-DRAFT.md) (not a published release)
+- [Pages deployment run](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/actions/runs/46498962869) — successful at recorded revision
+- [Gitleaks audit run](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/actions/runs/46498777754) — 15/15 clean at scanned snapshot; subsequent changes require another scan

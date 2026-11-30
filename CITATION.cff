@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you reference this portfolio, cite the relevant repository and commit. Historical claims are not independently verified."
+title: "SHADEX Research Portfolio"
+type: software
+authors:
+  - name: "SHADEX Research Portfolio"
+repository-code: "https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio"

@@ -1,23 +1,23 @@
 # Research progress — 2026-12-01
 
-All 15 public repositories and their README files were checked. The 14 subject repositories have newly written research protocols. All 14 have new synthetic Python labs and read-only GitHub Actions workflows; test execution and CI outcomes are not verified. No original research findings, original source code or private reports have been recovered by this update.
+All 15 public repositories and their README files were checked. The 14 subject repositories have newly written research protocols. All 14 have new synthetic Python labs and read-only GitHub Actions workflows; offline execution passed; hosted CI outcomes are not verified. No original research findings, original source code or private reports have been recovered by this update.
 
 | Subject | Protocol | Synthetic lab and CI |
 |---|---|---|
-| [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) | Added | Added; run unverified |
-| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) | Added | Added; run unverified |
-| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) | Added | Added; run unverified |
-| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) | Added | Added; run unverified |
-| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) | Added | Added; run unverified |
-| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) | Added | Added; run unverified |
-| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) | Added | Added; run unverified |
-| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Added | Added; run unverified |
-| [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Added | Added; run unverified |
-| [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) | Added | Added; run unverified |
-| [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Added | Added; run unverified |
-| [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Added | Added; run unverified |
-| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) | Added | Added; run unverified |
-| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) | Added | Added; run unverified |
+| [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) | Added | Added; offline tests passed; hosted CI unverified |
+| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Added | Added; offline tests passed; hosted CI unverified |
+| [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Added | Added; offline tests passed; hosted CI unverified |
+| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) | Added | Added; offline tests passed; hosted CI unverified |
+| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) | Added | Added; offline tests passed; hosted CI unverified |
 
 ## Research publication process
 
@@ -33,7 +33,7 @@ flowchart TD
 
 ## Next gates
 - Recover original source and reports from authorized archives; preserve provenance.
-- Test all labs and record exact output, limitations and tool versions.
+- Review hosted CI outcomes; local lab execution results recorded.
 - Expand the initial labs, add topic-specific diagrams, release notes, citation metadata and source-specific licensing only when rights are confirmed.
 - Perform secret scanning including history before adding recovered files; obtain disclosure permission.
 - Enable GitHub Pages for the static site, verify its deployment, and configure reviewed updates. No claim of a live deployment.
@@ -45,3 +45,6 @@ Added recovery inventory, publication review checklist, citation metadata and a 
 
 ## Verified offline testing
 All 14 GitHub lab blobs matched locally executed copies; 41/41 test methods passed on Python 3.13.5. See [the exact blob hashes and test counts](LOCAL-TEST-RESULTS.md). Hosted CI outcomes remain unverified. This supersedes earlier statements that local tests were not yet run.
+
+## n8n integration status
+The existing Personal OS draft was updated to monitor the 14 research subject repositories via public GitHub Actions metadata, retaining the general repository sample. Existing credentials, delivery recipients and gates were not changed. The draft was saved without new validation warnings; live execution and production publication of the changes have not been verified. No automatic disclosure or external research testing is configured.

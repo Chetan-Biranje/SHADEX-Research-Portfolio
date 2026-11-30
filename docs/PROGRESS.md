@@ -42,3 +42,6 @@ flowchart TD
 The available historical handover and inventory were located, but original implementation files and report evidence were not established by the current search. Do not treat new synthetic examples as recovered originals. CI workflows are present; successful runs still require verification.
 ## Governance update
 Added recovery inventory, publication review checklist, citation metadata and a read-only weekly GitHub Actions availability check. The workflow is configured for Monday 09:00 IST and manual runs. Actual workflow execution, secret scanning, release tags, GitHub Pages settings and n8n integration remain unverified or pending.
+
+## Verified offline testing
+All 14 GitHub lab blobs matched locally executed copies; 41/41 test methods passed on Python 3.13.5. See [the exact blob hashes and test counts](LOCAL-TEST-RESULTS.md). Hosted CI outcomes remain unverified. This supersedes earlier statements that local tests were not yet run.

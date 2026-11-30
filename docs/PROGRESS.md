@@ -4,20 +4,20 @@ All 15 public repositories and their README files were checked. The 14 subject r
 
 | Subject | Protocol | Synthetic lab and CI |
 |---|---|---|
-| [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) | Added | Added; offline tests passed; hosted CI unverified |
-| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Added | Added; offline tests passed; hosted CI unverified |
-| [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Added | Added; offline tests passed; hosted CI unverified |
-| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) | Added | Added; offline tests passed; hosted CI unverified |
-| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) | Added | Added; offline tests passed; hosted CI unverified |
+| [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) | Added | Added; baseline offline and hosted CI passed |
+| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Added | Added; baseline offline and hosted CI passed |
+| [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) | Added | Added; baseline offline and hosted CI passed |
+| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) | Added | Added; baseline offline and hosted CI passed |
 
 ## Research publication process
 
@@ -54,3 +54,12 @@ The read-only research CI monitoring change was published in the existing Person
 
 ## Hosted CI verification update
 All 28 returned lab regression CI runs across 14 subject repositories succeeded. A preliminary credential-pattern screen of 14 technical research documents returned no matches; all 15 default branch file trees were inventoried. See [the CI links and review scope](CI-SECURITY-REVIEW.md). This supersedes previous hosted CI pending status. Comprehensive history secret scanning, Pages activation, release review, and original artifact recovery remain pending. The central health workflow has no observed runs yet.
+
+
+## Current milestone — verified and pending
+- 15/15 public repositories reported clean in [Gitleaks job](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/actions/runs/46498777754); scan predates the new advanced files and is not a comprehensive security certification.
+- [Pages deployment run](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/actions/runs/46498962869) succeeded at its recorded revision. Current live content not independently fetched.
+- [Five additional labs](ADVANCED-LABS.md) committed with five successful new hosted regression runs. 19 additional test methods defined, supplementing 41 previously locally verified tests.
+- [Master roadmap](MASTER-ROADMAP.md), paper template, content draft template and draft release notes added. Actual release tags and original source recovery remain pending.
+- Recent Personal OS runs reported success (execution IDs 331 and 330); these metadata alone do not prove the research monitoring branch ran or Slack/Telegram delivery succeeded.
+- Fresh history scanning, authorization for recovered files, full audit, advanced integration and release review remain open. This section supersedes the earlier status snapshots.

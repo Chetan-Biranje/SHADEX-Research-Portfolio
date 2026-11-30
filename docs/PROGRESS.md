@@ -1,0 +1,39 @@
+# Research progress — 2026-12-01
+
+All 15 public repositories and their README files were checked. The 14 subject repositories have newly written research protocols. Four have new synthetic Python labs and read-only GitHub Actions workflows; test execution and CI outcomes are not verified. No original research findings, original source code or private reports have been recovered by this update.
+
+| Subject | Protocol | Synthetic lab and CI |
+|---|---|---|
+| [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) | Added | Added; run unverified |
+| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) | Added | Pending |
+| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) | Added | Added; run unverified |
+| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) | Added | Pending |
+| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) | Added | Pending |
+| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) | Added | Pending |
+| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) | Added | Pending |
+| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Added | Added; run unverified |
+| [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Added | Pending |
+| [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) | Added | Added; run unverified |
+| [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Added | Pending |
+| [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Added | Pending |
+| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) | Added | Pending |
+| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) | Added | Pending |
+
+## Research publication process
+
+```mermaid
+flowchart TD
+ A[Historical inventory] --> B[Recover original evidence]
+ B --> C[Confirm scope and permission]
+ C --> D[Local reproducibility and remediation tests]
+ D --> E[Human review and redaction]
+ E --> F[Public research publication]
+ E --> G[Keep confidential evidence private]
+```
+
+## Next gates
+- Recover original source and reports from authorized archives; preserve provenance.
+- Test all labs and record exact output, limitations and tool versions.
+- Add remaining labs, diagrams, release notes, citation metadata and source-specific licensing only when rights are confirmed.
+- Perform secret scanning including history before adding recovered files; obtain disclosure permission.
+- Enable GitHub Pages for the static site, verify its deployment, and configure reviewed updates. No claim of a live deployment.

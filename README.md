@@ -35,4 +35,4 @@ See each repository for evidence limitations and defensive research notes.
 ## Verified offline tests
 
 - [Local test report: 41/41 passed, 14/14 SHA-matched files](docs/LOCAL-TEST-RESULTS.md)
-- GitHub-hosted CI results still require verification.
+- GitHub-hosted CI: 28/28 observed runs successful across 14 subject repositories. See [hosted CI and preliminary security review](docs/CI-SECURITY-REVIEW.md).

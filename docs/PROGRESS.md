@@ -40,3 +40,5 @@ flowchart TD
 
 ## Archive search update
 The available historical handover and inventory were located, but original implementation files and report evidence were not established by the current search. Do not treat new synthetic examples as recovered originals. CI workflows are present; successful runs still require verification.
+## Governance update
+Added recovery inventory, publication review checklist, citation metadata and a read-only weekly GitHub Actions availability check. The workflow is configured for Monday 09:00 IST and manual runs. Actual workflow execution, secret scanning, release tags, GitHub Pages settings and n8n integration remain unverified or pending.

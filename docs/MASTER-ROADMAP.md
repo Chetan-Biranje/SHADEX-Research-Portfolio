@@ -26,7 +26,7 @@ These are small offline regression examples, not full scanners, cloud emulators,
 5. Review dependencies and full reachable history after changes; keep raw secret findings private.
 6. Prepare draft article and social post; require human approval before posting.
 7. Publish a reviewed prerelease with test links and limitations; no claim of production security certification.
-8. Use existing n8n Personal OS for public GitHub CI summaries; confirm actual Slack/Telegram delivery using existing owner-only gates. NVD, CISA KEV, EPSS and OSV are defensive data sources, not authorization to test third-party services. Aelyrix integration remains standby until verified.
+8. Use existing n8n Personal OS for public GitHub CI summaries; confirm actual Slack/Telegram delivery using existing owner-only gates. NVD, CISA KEV, EPSS and OSV are defensive data sources, not authorization to test third-party services.
 9. Maintain a versioned evidence register and reviewed public portfolio; never automatically publish vulnerability details or apply speculative remediation to production.
 
 ## Remaining dependencies

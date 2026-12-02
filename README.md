@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://github.com/Chetan-Biranje"><img src="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/926e0449a37d1d4c6c67c318755f7a2f91eb4e67/assets/shadex-research-banner.svg" width="760" alt="ShadeX · Cybersecurity Researcher"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Chetan-Biranje">Researcher profile</a> ·
+  <a href="https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio">Research portfolio</a> ·
+  <a href="https://chetanbiranje.medium.com/">Research notes</a>
+</p>
+
 # SHADEX Research Portfolio
 
 Curated cybersecurity research summaries by topic. Reconstructed from historical project handover records with AI assistance; not an archive of original source code or a claim of independently verified findings.

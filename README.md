@@ -55,3 +55,9 @@ See each repository for evidence limitations and defensive research notes.
 - [v0.1.0 prerelease draft](docs/RELEASE-0.1.0-DRAFT.md) (not a published release)
 - [Pages deployment run](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/actions/runs/46498962869) — successful at recorded revision
 - [Gitleaks audit run](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/actions/runs/46498777754) — 15/15 clean at scanned snapshot; subsequent changes require another scan
+
+## December 2026 learning materials
+
+- [Learning index](docs/learning-material-index-2026-12-04.md)
+- [Research policy](docs/responsible-research-policy.md)
+- [Paper reading notes](docs/research-paper-reading-notes.md)

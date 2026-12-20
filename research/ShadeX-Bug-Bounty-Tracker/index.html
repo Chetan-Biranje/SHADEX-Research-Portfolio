@@ -1,0 +1,20 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ShadeX | Sample tracker</title>
+<style>body{margin:6vw auto;padding:0 5%;max-width:850px;background:#101f31;color:#e4edf6;font:16px/1.6 system-ui}small,output{color:#62dfc8}select{padding:10px;border-radius:8px}table{width:100%;text-align:left;background:#192e45;border-radius:14px;margin:20px 0}td,th{padding:1.5vw;border-bottom:1px solid #375065}output{display:block;margin-top:24px}</style>
+<small>SHADEX / FICTIONAL DATA</small><h1>Report review</h1><label>Status <select><option>All</option></select></label>
+<output></output><table><thead><tr><th>Example</th><th>Status</th><th>Paid</th></tr></thead><tbody></tbody></table>
+<script>
+const rows=[['Maple','Pending',0],['Cedar','Draft',0],['Elm','Informational',0],['Pine','Duplicate',0],['Ash','Rejected',0]]
+const menu=document.querySelector('select'),body=document.querySelector('tbody')
+for(const status of new Set(rows.map(r=>r[1])))menu.add(new Option(status,status))
+function render(){
+ const shown=rows.filter(r=>menu.value==='All'||r[1]===menu.value)
+ body.replaceChildren()
+ for(const [name,status,paid] of shown){
+  const row=body.insertRow()
+  for(const value of [name,status,'$'+paid])row.insertCell().textContent=value
+ }
+ document.querySelector('output').textContent=shown.length+' visible • '+shown.filter(r=>r[1]!=='Draft').length+' submitted • $'+shown.reduce((sum,r)=>sum+r[2],0)+' paid'
+}
+menu.onchange=render
+render()
+</script></html>

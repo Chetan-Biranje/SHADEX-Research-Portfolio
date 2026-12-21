@@ -4,20 +4,20 @@ All 15 public repositories and their README files were checked. The 14 subject r
 
 | Subject | Protocol | Synthetic lab and CI |
 |---|---|---|
-| [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) | Added | Added; baseline offline and hosted CI passed |
-| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) | Added | Added; baseline offline and hosted CI passed |
-| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) | Added | Added; baseline offline and hosted CI passed |
-| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) | Added | Added; baseline offline and hosted CI passed |
-| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) | Added | Added; baseline offline and hosted CI passed |
-| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) | Added | Added; baseline offline and hosted CI passed |
-| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) | Added | Added; baseline offline and hosted CI passed |
-| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Added | Added; baseline offline and hosted CI passed |
-| [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Added | Added; baseline offline and hosted CI passed |
-| [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) | Added | Added; baseline offline and hosted CI passed |
-| [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Added | Added; baseline offline and hosted CI passed |
-| [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Added | Added; baseline offline and hosted CI passed |
-| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) | Added | Added; baseline offline and hosted CI passed |
-| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) | Added | Added; baseline offline and hosted CI passed |
+| [API-Authorization-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/API-Authorization-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Web-Application-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Business-Logic-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/OAuth-OIDC-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/OWASP-Security-Labs) | Added | Added; baseline offline and hosted CI passed |
+| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/DevSecOps-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Threat-Modeling-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Digital-Forensics-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Linux-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Linux-Security-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Secure-Coding-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Secure-Coding-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Python-Security-Utilities](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Python-Security-Utilities) | Added | Added; baseline offline and hosted CI passed |
+| [Security-Recon-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Security-Recon-Research) | Added | Added; baseline offline and hosted CI passed |
+| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Bug-Bounty-Research-Notes) | Added | Added; baseline offline and hosted CI passed |
+| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Application-Security-Playbooks) | Added | Added; baseline offline and hosted CI passed |
 
 ## Research publication process
 

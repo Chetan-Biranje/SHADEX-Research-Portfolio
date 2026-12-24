@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security reporting
+    url: https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/security/advisories/new
+    about: Use private reporting when enabled; follow SECURITY.md otherwise.
+  - name: Project documentation
+    url: https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio#readme
+    about: Review project scope, evidence and known limitations first.
